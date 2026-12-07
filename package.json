@@ -1,0 +1,8 @@
+{
+  "name": "@backkit/i18n",
+  "version": "0.1.0",
+  "description": "Locale and translation service for Backkit",
+  "main": "index.js",
+  "engines": {"node": "^24.15.0 || ^26.0.0"},
+  "scripts": {"test": "node --test"}
+}
